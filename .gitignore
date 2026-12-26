@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Android build & local config
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.apk
+*.aab
+
+# iOS build & Pods
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
+*.xcarchive
+
+# OS & OneDrive temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+.env
+.env.local
